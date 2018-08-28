@@ -5,7 +5,7 @@ Segue abaixo a lista de integrantes que formam o grupo:
 | Nome | GitHub | Email |
 |:----:|:------:|:-----:|
 |   Pedro Daniel C. Matias   |    pdaniel37    |   pedrodaniel.unb@gmail.com    |
-|      |        |       |
+|   Fabiana Luiza V. P. Ribas   |    fabianaribas    |   fabianalv.ribas@gmail.com    |
 |      |        |       |
 |      |        |       |
 |      |        |       |
