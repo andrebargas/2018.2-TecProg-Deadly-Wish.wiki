@@ -29,7 +29,7 @@ Com o foco em técnicas de programação, é altamente recomendado que se compil
 
 ## Ferramenta de análise estática
 
-Também utilizaremos uma [ferramenta de análise estática](https://github.com/andrebargas/2018.2-TecProg-Deadly-Wish/wiki/Ferramenta-de-an%C3%A1lise-est%C3%A1tica) que é o _cppcheck_. Após compilar o código e antes de executá-lo, rode a ferramenta com o seguinte comando:
+Também utilizaremos uma [ferramenta de análise estática](https://github.com/andrebargas/2018.2-TecProg-Deadly-Wish/wiki/Ferramenta-de-an%C3%A1lise-est%C3%A1tica) que é o _Cppcheck_. Após compilar o código e antes de executá-lo, rode a ferramenta com o seguinte comando:
 
 `$ cppcheck --enable=all main.c` 
 
