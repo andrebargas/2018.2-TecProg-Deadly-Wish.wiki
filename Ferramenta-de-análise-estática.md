@@ -1,4 +1,4 @@
-# cppcheck
+# Cppcheck
 
 O Cppcheck é uma ferramenta de análise estática de código para aplicações escritas em C/C++, O objetivo principal da ferramenta é encontrar erros que normalmente não são identificados pelo compilador, incluindo:
 * Desreferenciamento de um ponteiro não inicializado.
@@ -16,7 +16,7 @@ Você pode instalá-lo no seu Ubuntu com o comando:
 
 ## Rodando a ferramenta
 
-Para rodar o cppcheck no seu código digite:
+Para rodar o Cppcheck no seu código digite:
 
 `$ cppcheck main.c`
 
@@ -24,7 +24,7 @@ O parâmetro enable=all permite realizar todas as checagens existentes:
 
 `$ cppcheck --enable=all test.c`
 
-## Estendendo o cppcheck
+## Estendendo o Cppcheck
 
 O Cppcheck pode ser estendido criando-se novas regras de checagem com [expressões regulares](http://cppcheck.sourceforge.net/manual.html#idp5636912) ou mesmo através de [módulos escritos em Python](http://cppcheck.sourceforge.net/manual.html#idp5667152).
 
