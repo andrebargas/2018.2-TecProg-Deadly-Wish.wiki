@@ -1,1 +1,14 @@
-Welcome to the 2018.2-TecProg-Deadly-Wish wiki!
+Esta é a wiki do repositório da matéria de técnicas de programação, onde o objetivo é aplicar as técnicas ministradas em sala de aula em algum programa de código aberto já desenvolvido. O programa escolhido pelo nosso grupo foi o jogo Deadly Wish, o [código-fonte](https://github.com/unbgames/Deadly-Wish) encontra-se disponível no GitHub.
+
+Segue abaixo a lista de integrantes que formam o grupo:
+
+| Nome | GitHub | Email |
+|:----:|:------:|:-----:|
+|   Pedro Daniel C. Matias   |    pdaniel37    |   pedrodaniel.unb@gmail.com    |
+|      |        |       |
+|      |        |       |
+|      |        |       |
+|      |        |       |
+|      |        |       |
+|      |        |       |
+|      |        |       |
