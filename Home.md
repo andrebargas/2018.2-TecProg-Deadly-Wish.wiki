@@ -6,7 +6,7 @@ Segue abaixo a lista de integrantes que formam o grupo:
 |:----:|:------:|:-----:|
 |   Pedro Daniel C. Matias   |    pdaniel37    |   pedrodaniel.unb@gmail.com    |
 |   Fabiana Luiza V. P. Ribas   |    fabianaribas    |   fabianalv.ribas@gmail.com    |
-|      |        |       |
+|   André Hernandez Bargas   |   andrebargas   |   andrebargas@gmail.com   |
 |      |        |       |
 |      |        |       |
 |      |        |       |
