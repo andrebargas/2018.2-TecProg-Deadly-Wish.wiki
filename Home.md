@@ -6,9 +6,9 @@ Segue abaixo a lista de integrantes que formam o grupo:
 |:----:|:------:|:-----:|
 |   André Hernandez Bargas   |   andrebargas   |   andrebargas@gmail.com   |
 |   Fabiana Luiza V. P. Ribas   |    fabianaribas    |   fabianalv.ribas@gmail.com    |
+|   João Pedro Mota Jardim   |    jpmota2208    |   jpmota.unb@gmail.com    |
 |   Pedro Daniel C. Matias   |    pdaniel37    |   pedrodaniel.unb@gmail.com    |
 |   Rodrigo Dadamos Lopes da Silva   |   Rdadamos     |   rodrigodadamos@gmail.com    |
-|      |        |       |
 |      |        |       |
 |      |        |       |
 |      |        |       |
